@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+*.log
+
+# SQLite databases
+data/*.sqlite
+data/*.sqlite-journal
+*.sqlite
+*.sqlite-journal
+
+# env
+.env
+.env.local
+
+# OS
+.DS_Store
